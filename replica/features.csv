@@ -1,0 +1,11 @@
+feature,area,priority,original,clone,notes
+Index stats table (latest previous highest lowest),S01 Index,must,Trading Economics,yes,from index_values
+From and To city pickers,S02 Compare,must,Google Flights,yes,replaces single route dropdown
+Swap direction button,S02 Compare,skip,Google Flights,no,basket tracks one direction per pair so swap would show no data
+Cheapest routes table with mode filter,S04 Fares,must,HappyFares,yes,median and lowest fare per route
+Sort cheapest or most expensive,S04 Fares,should,HappyFares,yes,covers highest median table
+Book-early check 7 vs 30 days,S04 Fares,should,HappyFares tips,yes,computed from our data per route
+Headline stat cards,S01 Index,could,HappyFares,no,already have index cards
+Range buttons 1Y 3Y 5Y,S01 Index,skip,Trading Economics,no,only 1 day of history
+Day-of-week and time-of-day tips,S04 Fares,skip,HappyFares,no,would be invented numbers
+Price alerts and price lock,-,skip,ixigo / Google,no,needs accounts; out of scope
